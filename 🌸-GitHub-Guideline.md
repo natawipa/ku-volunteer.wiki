@@ -6,7 +6,7 @@
 ## 1. Branch Naming
 
 **Pattern**
- <type>/<area>/<short-description>
+`<type>/<area>/<short-description>`
 
 
 
@@ -34,7 +34,7 @@ test/backend/add-user-service-tests
 ## 2. Commit Messages
 
 **Format**
-<type>(area): <short summary>
+`<type>(area): <short summary>`
 
 **Examples**
 feature(frontend): add login form
