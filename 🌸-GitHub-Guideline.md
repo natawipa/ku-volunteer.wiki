@@ -6,7 +6,7 @@
 ## 1. Branch Naming
 
 **Pattern**
-<type>/<area>/<short-description>
+ <type>/<area>/<short-description>
 
 
 
