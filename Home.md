@@ -26,10 +26,15 @@
 **Examples**
 
 `feature/frontend/KU-12-login-form`
+
 `bugfix/backend/KU-15-auth-timeout`
+
 `hotfix/backend/KU-20-docker-fix`
+
 `chore/frontend/KU-25-update-dependencies`
+
 `docs/frontend/KU-30-readme-update`
+
 `test/backend/KU-35-user-service-tests`
 
 ---
