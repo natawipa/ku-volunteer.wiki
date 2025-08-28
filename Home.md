@@ -6,13 +6,14 @@
 ## 1. Branch Naming
 
 **Pattern**
-`<type>/<area>/<short-description>`
+`<type>/<area>/<ISSUE-ID>-<short-description>`
 
 
 
 **Types**
 - `feature` – new functionality  
 - `fix` – bug fix  
+- `hotfix` – urgent fix for production  
 - `docs` – documentation only  
 - `style` – small style/UI tweaks (frontend only)  
 - `test` – tests only  
@@ -24,10 +25,12 @@
 
 **Examples**
 
-feature/frontend/login-page
-fix/backend/user-auth-bug
-chore/frontend/update-deps
-test/backend/add-user-service-tests
+feature/frontend/KU-12-login-form
+bugfix/backend/KU-15-auth-timeout
+hotfix/backend/KU-20-docker-fix
+chore/frontend/KU-25-update-dependencies
+docs/frontend/KU-30-readme-update
+test/backend/KU-35-user-service-tests
 
 ---
 
