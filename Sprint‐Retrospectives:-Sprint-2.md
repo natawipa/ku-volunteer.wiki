@@ -52,7 +52,7 @@ The team successfully implemented JWT-based authentication, developed the homepa
 
 ## 6. Team Acknowledgements
 > Appreciation to **Natawipa** for implementing JWT authentication and securing backend endpoints.  
-> Thanks to **Supidcha** for completing the Homepage ahead of schedule.  
+> Thanks to **Supidcha** for implementing Google OAuth.  
 > Recognition to **Swischya** for developing the Login Page with form validation.  
 > Acknowledgement to **Yatichapat** for completing the Profile Page.
 
