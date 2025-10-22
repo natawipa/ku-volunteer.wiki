@@ -65,6 +65,7 @@ The team successfully implemented the Activity model with backend APIs, allowing
 
 ## 7. Constructive Feedback
 > - **Yatichapat:** Communicate proactively when encountering issues, provide frequent progress updates, use Docker, and test builds before pushing code.  
+> - **Swischya:** Maintain consistent progress and ensuring timely task updates. 
 > - All team members: Continue improving Git workflow and conflict resolution practices.  
 > - Improve frontend-backend coordination to prevent delays and integration issues.  
 > - Document APIs clearly to facilitate frontend development.
