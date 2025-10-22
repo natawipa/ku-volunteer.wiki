@@ -9,21 +9,21 @@
 Establish the core development environment, project structure, and design foundation to enable efficient feature development in subsequent sprints.
 
 **Summary of Achievements:**  
-The team successfully set up the main development infrastructure, configured essential tools, and aligned on the initial design direction. Early collaboration between backend, frontend, and design members provided a solid technical and creative foundation for future implementation work.
+The team successfully set up the main development infrastructure, configured essential tools, and aligned on the initial design direction. Early collaboration between backend, frontend, and design members provided a strong technical and creative foundation for future implementation work.
 
 ---
 
 ## 2. What Went Well
 - Successfully set up the main tools: **Django**, **Next.js**, **Docker**, **CI/CD**, and **linting configurations**.  
-- All assigned setup and design tasks were completed on time.  
-- Received early and constructive feedback from **UI mockups** and **UX wireframes**, allowing for quick alignment on design standards.  
+- All setup and design tasks were completed on schedule.  
+- Received early and constructive feedback from **UI mockups** and **UX wireframes**, allowing for early alignment on design standards.  
 
 ---
 
 ## 3. What Can Be Improved
 - The **handoff between design and development** should include clearer documentation and component naming conventions.  
-- **Task requirements** can be described in more detail to prevent ambiguity during setup and integration.  
-- **Progress communication** to stakeholders can be improved through structured updates or a sprint summary dashboard.  
+- **Task requirements** need to be more detailed to avoid ambiguity during setup and integration.  
+- **Progress reporting** to stakeholders should be improved through structured updates or a sprint summary dashboard.  
 
 ---
 
@@ -50,13 +50,18 @@ The team successfully set up the main development infrastructure, configured ess
 ---
 
 ## 6. Team Acknowledgements
-> Appreciation to **Swischya and Yatichapat** for completing the design handoff early, which allowed the team to prepare for frontend integration ahead of schedule.  
-> Acknowledgement to **Natawipa** for successfully setting up Docker, CI/CD, and linting configurations, ensuring a consistent and reliable development environment.  
-> Thanks to **Supidcha** for initializing both the backend and frontend projects, creating a strong foundation for further development.
+> Appreciation to **Swischya and Yatichapat** for completing the design handoff early, allowing the team to prepare for frontend integration ahead of schedule.  
+> Recognition to **Natawipa** for successfully setting up Docker, CI/CD, and linting configurations, ensuring a consistent and reliable development environment.  
+> Thanks to **Supidcha** for initializing both the backend and frontend projects, establishing a solid foundation for future development.
 
 ---
 
-## 7. Lessons Learned
+## 7. Constructive Feedback
+> All team members should improve their understanding of **Docker** and **containerization concepts** to enhance development consistency and deployment efficiency.
+
+---
+
+## 8. Lessons Learned
 - Early setup of CI/CD and linting improves workflow consistency and code quality.  
 - Clear communication during setup prevents misalignment between backend and frontend environments.  
 - Having finalized mockups early helps streamline frontend development in the next sprint.  
