@@ -6,17 +6,25 @@
 ## 1. Sprint Overview
 
 **Sprint Goal:**  
-[Describe the main objective of the sprint, e.g., "Implement core features for activity management and establish secure authentication."]
+Implement student application and organizer management workflows, including activity browsing, application handling, and image upload features to enhance user engagement and event management.  
 
 **Summary of Achievements:**  
-[Summarize key accomplishments, e.g., "Implemented backend APIs, developed frontend pages, and established basic user authentication."]
+- Completed core functionality for student applications (apply/cancel).  
+- Implemented organizer approval/rejection flow for applications.  
+- Added activity filtering and search by category or name.  
+- Developed profile and activity image upload features.  
+- Improved admin UI for pending event review.  
+- Added student notification system for application updates.  
 
 ---
 
 ## 2. What Went Well
-- [Highlight specific tasks, features, or processes that were successful, e.g., "Implemented JWT-based authentication."]  
-- [Include collaboration successes, e.g., "Team effectively resolved merge conflicts."]  
-- [Other achievements, e.g., "Backend APIs connected to frontend successfully."]
+- Student application system (backend + frontend) integrated successfully.  
+- Organizer dashboard workflow (approve/reject) implemented and tested.  
+- Activity search and filter functions working smoothly.  
+- Image upload for profiles and activities works with multiple formats (PDF/JPG/PNG).  
+- Admin dashboard improvements streamlined data fetching.  
+- Good team collaboration and code sharing between frontend and backend.  
 
 ---
 
@@ -42,8 +50,10 @@
 
 | Member | Key Contributions | Items for Approval or Review | Next Sprint Focus |
 |---------|------------------|------------------------------|-------------------|
-| [Member] | [Main contributions for this sprint] | [Files, APIs, or features to review] | [Next sprint tasks] |
-| [Member] | [Main contributions for this sprint] | [Files, APIs, or features to review] | [Next sprint tasks] |
+| **Swischya** | Developed frontend activity list and Apply button | Activity list UI | UI refinement and integration with check-in system |
+| **Natawipa** | Implemented backend student application model, apply/cancel APIs, and image upload | Application API, image upload module | Refactor backend code and build check-in system |
+| **Supidcha** | Created organizer approval/rejection workflow and student notifications | Organizer dashboard, notification logic | Refactor backend code and build check-in system |
+| **Yatichapat** | Developed activity filtering/search and improved admin UI | Activity filter component, admin dashboard | UI refinement and integration with check-in system |
 
 ---
 
