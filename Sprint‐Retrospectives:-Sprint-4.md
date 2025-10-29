@@ -21,7 +21,7 @@ Implement student application and organizer management workflows, including acti
 ## 2. What Went Well
 - Student application system (backend + frontend) integrated successfully.  
 - Organizer dashboard workflow (approve/reject) implemented and tested.  
-- Activity search and filter functions working smoothly.  
+- Activity search and filter functions are working smoothly.  
 - Image upload for profiles and activities works with multiple formats (PDF/JPG/PNG).  
 - Admin dashboard improvements streamlined data fetching.  
 - Good team collaboration and code sharing between frontend and backend.  
@@ -29,9 +29,11 @@ Implement student application and organizer management workflows, including acti
 ---
 
 ## 3. What Can Be Improved
-- [List processes, tools, or communication issues to improve, e.g., "Enhance frontend-backend communication."]  
-- [Individual notes for improvement if needed, e.g., "Member X: communicate progress more frequently, test builds before pushing."]  
-- [Other lessons, e.g., "Provide clearer task requirements and documentation."]
+- Improve quality consistency in task completion.
+- Some tasks need to be finished on time and with fewer errors.
+- Frontend and Backend teams should communicate more effectively to ensure mutual understanding of requirements.
+- Provide clearer task requirements and better documentation.
+- Use the Figma design consistently as the reference for all UI components.   
 
 ---
 
@@ -39,10 +41,10 @@ Implement student application and organizer management workflows, including acti
 
 | No. | Action Item | Responsible | Expected Outcome |
 |-----|--------------|--------------|------------------|
-| 1 | [Action item description] | [Member name(s)] | [Expected result] |
-| 2 | [Action item description] | [Member name(s)] | [Expected result] |
-| 3 | [Action item description] | [Member name(s)] | [Expected result] |
-| 4 | [Action item description] | [Member name(s)] | [Expected result] |
+| 1 | Check-in model | Natawipa & Supidcha | functionally checking |
+| 2 | Check-in UI | Yatichapat & Swisschya | Good looking Design |
+| 3 | Test Case for all model | Natawipa & Supidcha | everything pass testcase |
+| 4 | connect checkin model with check in UI | Yatichapat & Swisschya | Everything connect well |
 
 ---
 
@@ -58,19 +60,22 @@ Implement student application and organizer management workflows, including acti
 ---
 
 ## 6. Team Acknowledgements
-> [Highlight team achievements and give credit, e.g., "Thanks to Member X for resolving merge conflicts efficiently."]  
-> [Appreciate cross-functional support, e.g., "Member Y for linking backend APIs to frontend."]  
+- Thanks to Natawipa for efficiently resolving merge conflicts.
+- Thanks to Natawipa and Swisschya for improving the UI styling using Prettier.
+- Thanks to Yatichapat for enhancing the admin UI and improving the search filter bar.
+- Thanks to Swisschya for implementing the student application feature.
+- Thanks to Supidcha for developing the notification system for students and organizations. 
 
 ---
 
 ## 7. Constructive Feedback
-> - [Feedback for individual members, e.g., "Member X: Communicate issues proactively and provide frequent progress updates."]  
-> - [Feedback for the whole team, e.g., "Improve Git workflow and conflict resolution practices."]  
-> - [Other suggestions, e.g., "Document APIs clearly for frontend development."]
+>- Frontend Team: Avoid using a single card component for everything; instead, create separate components as needed. Using one component for all cases reduces code quality.
+>- Member Supidcha: Please do not push cache files to GitHub.
+>- Backend Team: Please design more efficient models.
 
 ---
 
 ## 8. Lessons Learned
-- [Lesson 1, e.g., "Strong communication between frontend and backend teams prevents integration issues."]  
-- [Lesson 2, e.g., "Early testing reduces bugs and improves user experience."]  
-- [Lesson 3, e.g., "Proper task documentation and ownership improve productivity."]  
+- Strong communication between frontend and backend teams prevents integration issues and improves workflow efficiency. 
+- Consistent use of the Figma design maintains UI quality and alignment across all pages. 
+- Great teamwork and collaboration lead to faster problem-solving and higher-quality results.
