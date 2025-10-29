@@ -8,7 +8,7 @@ Welcome to the project wiki. Use the links below to navigate retrospectives, dev
 - [Sprint 1 Retrospective](https://github.com/natawipa/ku-volunteer/wiki/Sprint%E2%80%90Retrospectives:-Sprint-1)
 - [Sprint 2 Retrospective](https://github.com/natawipa/ku-volunteer/wiki/Sprint%E2%80%90Retrospectives:-Sprint-2)
 - [Sprint 3 Retrospective](https://github.com/natawipa/ku-volunteer/wiki/Sprint%E2%80%90Retrospectives:-Sprint-3)
-
+- [Sprint 4 Retrospective](https://github.com/natawipa/ku-volunteer/wiki/Sprint%E2%80%90Retrospectives:-Sprint-4)
 
 ---
 
