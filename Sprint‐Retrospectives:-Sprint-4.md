@@ -6,7 +6,7 @@
 ## 1. Sprint Overview
 
 **Sprint Goal:**  
-Implement student application and organizer management workflows, including activity browsing, application handling, and image upload features to enhance user engagement and event management.  
+Implement student application and organizer management workflows, including activity browsing, application handling, and image upload features to enhance user engagement and event management and notification for the organization and the student.  
 
 **Summary of Achievements:**  
 - Completed core functionality for student applications (apply/cancel).  
