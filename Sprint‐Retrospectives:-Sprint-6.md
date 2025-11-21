@@ -55,8 +55,8 @@ The team successfully introduced an observability stack, improved frontend relia
 
 ## 6. Constructive Feedback
 
-> - **Swischya and Natawipa** Please take better care of your health. Working fast is good, but sleeping is important too.  
-> - Work distribution needs improvement—everyone should receive tasks proportionate to their capacity.
+> **Swischya and Natawipa** Please take better care of your health. Working fast is good, but sleeping is important too.  
+> Work distribution needs improvement—everyone should receive tasks proportionate to their capacity.
 
 ---
 
