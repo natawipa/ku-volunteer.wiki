@@ -30,8 +30,8 @@ Implement student application check-in workflows, including document requirement
 | No. | Action Item | Responsible | Expected Outcome |
 |-----|--------------|--------------|------------------|
 | 1 | System Security and System Observability | Natawipa & Supidcha | Implement secure authentication and authorization mechanisms to detect and respond to security threats and ensure system reliability. |
-| 2 | Develop comprehensive test cases for frontend. | Yatichapat & Swisschya | Create detailed unit and integration tests covering UI components and user interactions to improve frontend reliability and catch issues early. |
-| 3 | End - to - end testing | Natawipa & Swisschya | Design and execute full workflow tests simulating real user scenarios to verify the entire system functions correctly, improving confidence before releases. |
+| 2 | Develop comprehensive test cases for frontend. | Yatichapat & Swischya | Create detailed unit and integration tests covering UI components and user interactions to improve frontend reliability and catch issues early. |
+| 3 | End - to - end testing | Natawipa & Swischya | Design and execute full workflow tests simulating real user scenarios to verify the entire system functions correctly, improving confidence before releases. |
 
 ---
 
