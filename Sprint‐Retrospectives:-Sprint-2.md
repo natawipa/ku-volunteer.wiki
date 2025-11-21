@@ -44,7 +44,6 @@ The team successfully implemented JWT-based authentication, developed the homepa
 | Member | Key Contributions | Referenced or Borrowed Code | Items for Approval or Review | Next Sprint Focus |
 |---------|------------------|------------------------------|------------------------------|-------------------|
 | Natawipa | Implemented **JWT-based authentication** and configured backend API endpoints | Based on Django authentication examples | `auth.py`, `jwt_utils.py` | Connect backend APIs with frontend; implement role-based protection; provide documentation for frontend use |
-| Supidcha | Developed the **Homepage** | Referred to Next.js page templates | `pages/index.tsx` | Connect frontend with backend endpoints |
 | Swischya | Developed the **Login Page** with form validation | Referred to Tailwind forms and Next.js examples | `pages/login.tsx`, `components/LoginForm.tsx` | Connect login form to backend API |
 | Yatichapat | Developed the **Profile Page** and initial page linking | Used Tailwind UI and Figma wireframes | `pages/profile.tsx`, `components/ProfileCard.tsx` | Implement Admin Dashboard; review and improve page linking and naming conventions |
 
