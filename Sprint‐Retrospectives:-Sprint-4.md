@@ -52,7 +52,7 @@ Implement student application and organizer management workflows, including acti
 
 | Member | Key Contributions | Items for Approval or Review | Next Sprint Focus |
 |---------|------------------|------------------------------|-------------------|
-| **Swischya** | Developed frontend activity list and Apply button | Activity list UI | UI refinement and integration with check-in system |
+| **Swischya** | Developed frontend activity list and Apply button with Approve student list and Pending Applicants list | Activity list UI | UI refinement and integration with check-in system |
 | **Natawipa** | Implemented backend student application model, apply/cancel APIs, and image upload | Application API, image upload module | Refactor backend code and build check-in system |
 | **Supidcha** | Created organizer approval/rejection workflow and student notifications | Organizer dashboard, notification logic | Refactor backend code and build check-in system |
 | **Yatichapat** | Developed activity filtering/search and improved admin UI | Activity filter component, admin dashboard | UI refinement and integration with check-in system |
