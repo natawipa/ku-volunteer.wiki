@@ -1,7 +1,6 @@
 # 📘 Database Schema
 
-This page documents the database schema for **KU Volunteer**.  
-The schema powers user management, student profiles, activities, applications, attendance tracking, and audit logs.
+This page documents the database schema for **KU Volunteer**.
 
 ---
 
