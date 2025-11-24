@@ -5,228 +5,191 @@ This page documents the database schema for **KU Volunteer**.
 ---
 
 ## 📊 Schema Diagram
-<img width="1772" height="1758" alt="Untitled (1)" src="https://github.com/user-attachments/assets/5c983a02-758c-4d33-909d-38f13ace7346" />
+<img width="1466" height="1116" alt="Untitled (2)" src="https://github.com/user-attachments/assets/81a6f790-0be4-4d49-9888-e4797f176f0c" />
 
 
 ---
 
 ## 🗂️ Tables & Entities
 
-### **Users**
-Stores all registered users (Students, Organizers, Admins).
+## Users
+Stores all users in the system.
 
-| Field           | Type        | Description |
-|-----------------|-------------|-------------|
-| id (PK)         | integer     | Unique identifier |
-| email           | varchar(255)| Login email (unique) |
-| password        | varchar(128)| Encrypted password |
-| first_name      | varchar(150)| First name |
-| last_name       | varchar(150)| Last name |
-| role            | varchar(20) | Role in system (`student`, `organizer`, `admin`) |
-| student_id      | varchar(20) | KU student ID (unique, for students only) |
-| phone_number    | varchar(15) | Contact phone |
-| profile_picture | varchar(255)| Profile image URL |
-| date_joined     | timestamptz | Registration timestamp |
-| is_active       | boolean     | Account status |
-| is_staff        | boolean     | Staff access flag |
-| is_superuser    | boolean     | Superuser flag |
-| last_login      | timestamptz | Last login timestamp |
-
----
-
-### **Student Profiles**
-One-to-one extension of `users` for additional student information.
-
-| Field              | Type         | Description |
-|--------------------|--------------|-------------|
-| id (PK)            | integer      | Unique identifier |
-| user_id (FK)       | integer      | References `users.id` (unique) |
-| faculty            | varchar(100) | Student's faculty |
-| major         | varchar(100) | Student's major |
-| year      | integer      | Current year (1-4) |
+| Field | Type | Description |
+|-------|-------|-------------|
+| id (PK) | integer | Unique identifier |
+| email | varchar(255) | User email (unique) |
+| password | varchar(128) | Encrypted password |
+| title | varchar(255) | Title (Mr/Ms/etc.) |
+| first_name | varchar(150) | First name |
+| last_name | varchar(150) | Last name |
+| role | varchar(20) | student / organizer / admin |
+| profile_picture | varchar(255) | Profile image URL |
+| created_at | datetime | Created timestamp |
+| updated_at | datetime | Updated timestamp |
+| is_active | boolean | Active flag |
+| is_staff | boolean | Staff flag |
+| is_superuser | boolean | Superuser flag |
 
 ---
 
-### **Organizations**
-Represents volunteer organizations.
 
-| Field         | Type        | Description |
-|---------------|-------------|-------------|
-| id (PK)       | integer     | Unique identifier |
-| orgname          | varchar(255)| Organization name |
-| orgtype   | text        | Organization type |
-| created_at    | timestamptz | Created timestamp |
-| updated_at    | timestamptz | Updated timestamp |
+## Student Profiles
+1:1 relationship with Users.
 
----
-
-### **Organization Members**
-Links users to organizations with roles.
-
-| Field             | Type        | Description |
-|-------------------|-------------|-------------|
-| id (PK)           | integer     | Unique identifier |
-| organization_id (FK)| integer   | References `organizations.id` |
-| user_id (FK)      | integer     | References `users.id` |
-| role              | varchar(20) | Member role (`owner`, `admin`, `member`) |
-| joined_at         | timestamptz | Join timestamp |
-
-**Unique constraint:** `(organization_id, user_id)`
+| Field | Type | Description |
+|-------|-------|-------------|
+| id (PK) | integer | Unique identifier |
+| user_id (FK) | integer | References users.id |
+| external_student_id | varchar(20) | External student ID |
+| year | integer | Study year |
+| faculty | varchar(150) | Faculty |
+| major | varchar(150) | Major |
 
 ---
 
-### **Activities**
-Represents volunteer activities/events.
+## Organizations Profiles
 
-| Field            | Type        | Description |
-|------------------|-------------|-------------|
-| id (PK)          | integer     | Unique identifier |
-| title            | varchar(255)| Activity title |
-| description      | text        | Activity details |
-| location         | varchar(255)| Event location |
-| start_at         | timestamptz | Start time |
-| end_at           | timestamptz | End time |
-| max_participants | integer     | Maximum participants |
-| status           | varchar(20) | Activity status (`open`, `closed`, `cancelled`, `completed`) |
-| category         | varchar(50) | Activity category |
-| cover_image      | varchar(255)| Cover image URL |
-| organizer_id (FK)| integer     | References `users.id` (organizer) |
-| organization_id (FK)| integer  | References `organizations.id` |
-| created_at       | timestamptz | Created timestamp |
-| updated_at       | timestamptz | Updated timestamp |
-
+| Field | Type | Description |
+|-------|-------|-------------|
+| id (PK) | integer | Unique identifier |
+| user_id (FK) | integer | Owner (references users.id) |
+| organization_type | varchar(255) | Type |
+| organization_name | varchar(255) | Name |
 ---
 
-### **Activity Categories**
-Predefined categories for activities.
+## Activities
+Volunteer activity information.
 
-| Field       | Type        | Description |
-|-------------|-------------|-------------|
-| id (PK)     | integer     | Unique identifier |
-| name        | varchar(50) | Category name (unique) |
-| description | text        | Category description |
-
----
-
-### **Activity Images**
-Additional images for activities.
-
-| Field        | Type        | Description |
-|--------------|-------------|-------------|
-| id (PK)      | integer     | Unique identifier |
-| activity_id (FK)| integer  | References `activities.id` |
-| image_url    | varchar(255)| Image URL |
-| caption      | text        | Image caption |
-| uploaded_at  | timestamptz | Upload timestamp |
+| Field | Type | Description |
+|--------|--------|------------|
+| id (PK) | integer | Identifier |
+| title | varchar(255) | Title |
+| description | text | Description |
+| location | varchar(255) | Location |
+| start_at | timestamptz | Start time |
+| end_at | timestamptz | End time |
+| max_participants | integer | Maximum participants |
+| status | varchar(20) | open / closed / cancelled / completed |
+| category | varchar(50) | Category |
+| organizer_id (FK) | integer | User organizer |
+| organization_id (FK) | integer | Organization profile |
+| created_at | timestamptz | Created time |
+| updated_at | timestamptz | Updated time |
+| cover_image | varchar(255) | Cover image URL |
 
 ---
+## Activity Categories
 
-### **Applications**
-Tracks student applications to activities.
-
-| Field            | Type        | Description |
-|------------------|-------------|-------------|
-| id (PK)          | integer     | Unique identifier |
-| activity_id (FK) | integer     | References `activities.id` |
-| student_id (FK)  | integer     | References `users.id` |
-| status           | varchar(20) | Application status (`pending`, `approved`, `rejected`, `cancelled`) |
-| applied_at       | timestamptz | Application submission time |
-| reviewed_at      | timestamptz | Review timestamp |
-| reviewed_by (FK) | integer     | References `users.id` (reviewer) |
-| rejection_reason | text        | Rejection reason (max 225 chars) |
-
-**Unique constraint:** `(activity_id, student_id)`
+| Field | Type | Description |
+|-------|-------|-------------|
+| id (PK) | integer | Identifier |
+| name | varchar(50) | Category name |
+| description | text | Description |
+| icon | varchar(50) | Icon path |
 
 ---
+## Activity Images
 
-### **Check-in Codes**
-Daily check-in codes for activities.
-
-| Field        | Type        | Description |
-|--------------|-------------|-------------|
-| id (PK)      | integer     | Unique identifier |
-| activity_id (FK)| integer  | References `activities.id` |
-| code         | varchar(6)  | 6-digit alphanumeric code |
-| valid_date   | date        | Date code is valid |
-| created_at   | timestamptz | Creation timestamp |
-
-**Unique constraint:** `(activity_id, valid_date)`
+| Field | Type | Description |
+|-------|-------|-------------|
+| id (PK) | integer | Identifier |
+| activity_id (FK) | integer | References activities.id |
+| image_url | varchar(255) | Image URL |
+| caption | text | Caption |
+| uploaded_at | timestamptz | Timestamp |
 
 ---
+## Applications
+Students apply for activities.
 
-### **Check-ins**
-Attendance records for activities.
-
-| Field             | Type        | Description |
-|-------------------|-------------|-------------|
-| id (PK)           | integer     | Unique identifier |
-| activity_id (FK)  | integer     | References `activities.id` |
-| student_id (FK)   | integer     | References `users.id` |
-| attendance_status | varchar(20) | Status (`present`, `absent`) |
-| checked_in_at     | timestamptz | Check-in timestamp |
-| marked_absent_at  | timestamptz | Auto-marked absent timestamp |
-
-**Unique constraint:** `(activity_id, student_id)`
-
----
-
-### **Social Auth**
-OAuth provider integration (Google, etc.).
-
-| Field              | Type        | Description |
-|--------------------|-------------|-------------|
-| id (PK)            | integer     | Unique identifier |
-| user_id (FK)       | integer     | References `users.id` |
-| provider           | varchar(50) | Provider name (`google`, etc.) |
-| provider_user_id   | varchar(255)| Provider's user ID |
-| access_token       | text        | OAuth access token |
-| refresh_token      | text        | OAuth refresh token |
-| expires_at         | timestamptz | Token expiration |
-| created_at         | timestamptz | Creation timestamp |
-
-**Unique constraint:** `(provider, provider_user_id)`
+| Field | Type | Description |
+|--------|--------|-------------|
+| id (PK) | integer | Identifier |
+| activity_id (FK) | integer | Activity |
+| student_id (FK) | integer | User(Student) |
+| status | varchar(20) | pending / approved / rejected / cancelled |
+| applied_at | timestamptz | Applied timestamp |
+| reviewed_at | timestamptz | Reviewed timestamp |
+| reviewed_by (FK) | integer | Reviewer user |
+| rejection_reason | text | Reason |
 
 ---
+## Check-in Codes
+Unique check-in codes generated per day.
 
-### **Notifications**
-User notifications system.
-
-| Field                   | Type        | Description |
-|-------------------------|-------------|-------------|
-| id (PK)                 | integer     | Unique identifier |
-| user_id (FK)            | integer     | References `users.id` |
-| type                    | varchar(50) | Notification type |
-| title                   | varchar(255)| Notification title |
-| message                 | text        | Notification message |
-| is_read                 | boolean     | Read status |
-| created_at              | timestamptz | Creation timestamp |
-| related_activity_id (FK)| integer     | References `activities.id` (optional) |
-| related_application_id (FK)| integer  | References `applications.id` (optional) |
+| Field | Type | Description |
+|--------|--------|-------------|
+| id (PK) | integer | Identifier |
+| activity_id (FK) | integer | References activities.id |
+| code | varchar(6) | 6-digit code |
+| valid_date | date | Date valid for |
+| created_at | timestamptz | Created time |
 
 ---
+## Check-ins
+Attendance records per student per activity.
 
-## 🔗 Relationships
+| Field | Type | Description |
+|--------|--------|-------------|
+| id (PK) | integer | Identifier |
+| activity_id (FK) | integer | Activity |
+| student_id (FK) | integer | User(Student) |
+| attendance_status | varchar(20) | present / absent |
+| checked_in_at | timestamptz | Timestamp |
+| marked_absent_at | timestamptz | Auto absent |
+---
+## Social Auth
+For OAuth connections.
 
-### **One-to-One**
-- `users` ↔ `student_profiles`: Each student user has one profile
+| Field | Type | Description |
+|--------|--------|-------------|
+| id (PK) | integer | Identifier |
+| user_id (FK) | integer | User |
+| provider | varchar(50) | google / facebook |
+| provider_user_id | varchar(255) | Provider UID |
+| access_token | text | Token |
+| refresh_token | text | Token |
+| expires_at | timestamptz | Expiration |
+| created_at | timestamptz | Timestamp |
+---
 
-### **One-to-Many**
-- `users` → `activities`: Organizer creates many activities
-- `users` → `applications`: Student has many applications
-- `users` → `check_ins`: Student has many check-ins
-- `users` → `notifications`: User receives many notifications
-- `users` → `organization_members`: User can be member of multiple organizations
-- `organizations` → `activities`: Organization hosts many activities
-- `organizations` → `organization_members`: Organization has many members
-- `activities` → `applications`: Activity receives many applications
-- `activities` → `check_ins`: Activity has many attendance records
-- `activities` → `check_in_codes`: Activity has daily codes
-- `activities` → `activity_images`: Activity has multiple images
+## 🔗 Entity Relationships
 
-### **Many-to-Many** (through join tables)
-- `users` ↔ `organizations`: Through `organization_members`
-- `users` ↔ `activities`: Through `applications` (student applies)
-- `users` ↔ `activities`: Through `check_ins` (attendance)
+users
+ ├── 1—1 student_profiles
+ ├── 1—N organizations_profiles
+ ├── 1—N activities (as organizer)
+ ├── 1—N applications (as student)
+ ├── 1—N applications (as reviewer)
+ ├── 1—N check_ins
+ ├── 1—N social_auth
+
+organizations_profiles
+ └── 1—N activities
+
+activities
+ ├── N—N users (via applications)
+ ├── N—N users (via check_ins)
+ ├── 1—N applications
+ ├── 1—N check_ins
+ ├── 1—N check_in_codes
+ └── 1—N activity_images
+
+activity_categories  
+ └── (no FK relations)
+
+applications
+ ├── N—1 users (student)
+ ├── N—1 users (reviewer)
+ └── N—1 activities
+
+check_ins
+ ├── N—1 users
+ └── N—1 activities
+
+check_in_codes
+ └── N—1 activities
 
 ---
 
