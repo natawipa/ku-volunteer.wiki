@@ -155,7 +155,7 @@ For OAuth connections.
 ---
 
 ## 🔗 Entity Relationships
-
+```
 users
  ├── 1—1 student_profiles
  ├── 1—N organizations_profiles
@@ -163,10 +163,12 @@ users
  ├── 1—N applications (as student)
  ├── 1—N applications (as reviewer)
  ├── 1—N check_ins
- ├── 1—N social_auth
+ └── 1—N social_auth
+
 
 organizations_profiles
  └── 1—N activities
+
 
 activities
  ├── N—N users (via applications)
@@ -176,21 +178,26 @@ activities
  ├── 1—N check_in_codes
  └── 1—N activity_images
 
-activity_categories  
+
+activity_categories
  └── (no FK relations)
+
 
 applications
  ├── N—1 users (student)
  ├── N—1 users (reviewer)
  └── N—1 activities
 
+
 check_ins
  ├── N—1 users
  └── N—1 activities
 
+
 check_in_codes
  └── N—1 activities
 
+```
 ---
 
 ## 📌 Data Flow Examples
