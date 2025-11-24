@@ -42,13 +42,8 @@ One-to-one extension of `users` for additional student information.
 | id (PK)            | integer      | Unique identifier |
 | user_id (FK)       | integer      | References `users.id` (unique) |
 | faculty            | varchar(100) | Student's faculty |
-| department         | varchar(100) | Student's department |
-| year_of_study      | integer      | Current year (1-4) |
-| bio                | text         | Student biography |
-| skills             | text         | Skills list |
-| interests          | text         | Areas of interest |
-| total_hours        | integer      | Total volunteer hours |
-| total_activities   | integer      | Total activities completed |
+| major         | varchar(100) | Student's major |
+| year      | integer      | Current year (1-4) |
 
 ---
 
@@ -58,13 +53,8 @@ Represents volunteer organizations.
 | Field         | Type        | Description |
 |---------------|-------------|-------------|
 | id (PK)       | integer     | Unique identifier |
-| name          | varchar(255)| Organization name |
-| description   | text        | Organization description |
-| contact_email | varchar(255)| Contact email |
-| contact_phone | varchar(15) | Contact phone |
-| website       | varchar(255)| Organization website |
-| logo          | varchar(255)| Logo image URL |
-| is_verified   | boolean     | Verification status |
+| orgname          | varchar(255)| Organization name |
+| orgtype   | text        | Organization type |
 | created_at    | timestamptz | Created timestamp |
 | updated_at    | timestamptz | Updated timestamp |
 
@@ -115,7 +105,6 @@ Predefined categories for activities.
 | id (PK)     | integer     | Unique identifier |
 | name        | varchar(50) | Category name (unique) |
 | description | text        | Category description |
-| icon        | varchar(50) | Icon identifier |
 
 ---
 
